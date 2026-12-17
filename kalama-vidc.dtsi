@@ -78,6 +78,7 @@
 
 		secure_non_pixel_cb {
 			compatible = "qcom,msm-vidc,context-bank";
+			status = "disabled";
 			label = "venus_sec_non_pixel";
 			iommus = <&apps_smmu 0x1944 0x0000>;
 			qcom,iommu-dma-addr-pool = <0x01000000 0x24800000>;
@@ -89,6 +90,7 @@
 
 		secure_bitstream_cb {
 			compatible = "qcom,msm-vidc,context-bank";
+			status = "disabled";
 			label = "venus_sec_bitstream";
 			iommus = <&apps_smmu 0x1941 0x0004>;
 			qcom,iommu-dma-addr-pool = <0x00500000 0xdfb00000>;
@@ -100,6 +102,7 @@
 
 		secure_pixel_cb {
 			compatible = "qcom,msm-vidc,context-bank";
+			status = "disabled";
 			label = "venus_sec_pixel";
 			iommus = <&apps_smmu 0x1943 0x0000>;
 			qcom,iommu-dma-addr-pool = <0x00500000 0xdfb00000>;
